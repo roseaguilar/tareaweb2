@@ -1,0 +1,75 @@
+.padre{
+    background-color: rgb(255, 251, 31);
+    padding: 10px;
+    display: flex;
+    height: 500px;
+    flex-direction:row;
+    flex-wrap: wrap-reverse;
+    flex-grow: 500px;
+    align-content: flex-end ;
+    align-items: center;
+    justify-content: center;
+}
+.padre .caja{
+    background-color: rgb(116, 221, 74);
+    margin: 5px;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    width: 250px;
+}
+.padre .caja img{
+    width: 220px;
+    height: 200px;
+}
+
+*{margin: 10px;}
+.padre-grid{
+    background-color: rgb(255, 251, 34);
+    padding: 30px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows:1fr 4fr 1fr ;
+    
+}
+.padre-grid .a{
+    background-color: rgb(93, 236, 11);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(255, 255, 255);
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.padre-grid .b{
+    background-color: rgb(55, 194, 108);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(255, 255, 255);
+    grid-column: 1/2;
+    grid-row: 2/2;
+}
+.padre-grid .c{
+    background-color: rgb(54, 247, 182);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(255, 255, 255);
+}
+.padre-grid .d{
+    background-color: rgb(73, 245, 131);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(255, 255, 255);
+}
+.padre-grid .e{
+    background-color: rgb(73, 245, 131);
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(255, 255, 255);
+    grid-column: 1/4;
+    grid-row: 3/4;
+}
